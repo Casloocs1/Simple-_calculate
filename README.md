@@ -1,2 +1,2 @@
-# Simple-_calculate
+# Simple_calculate
 This is just a simple  real-time calculator with + - x /
